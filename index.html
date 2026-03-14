@@ -1,2 +1,109 @@
-<H1>Hola Mundo Supongo<H1/>
-<p> Jeronimo Valencia Diaz </p>
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Motos y Carros de Lujo</title>
+  <link rel="stylesheet" href="Untitled-1.css">
+  <style> </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Moto & Auto Luxury</div>
+      <nav>
+        <a href="#motos">Motos</a> |
+        <a href="#carros">Carros</a> |
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="bienvenida">
+      <img src="https://acnews.blob.core.windows.net/imgnews/extralarge/NAZ_2bc07187e264457fb397ff6b054421fc.jpg" alt="Imagen representativa de motos y carros de lujo">
+      <div class="intro">
+        <h1 id="bienvenida">Bienvenido a Moto & Auto Luxury</h1>
+        <p>Una pequeña galería de modelos legendarios como <strong>BMW S1000RR</strong>, <strong>Yamaha MT-09</strong> y <strong>Ferrari</strong>.</p>
+      </div>
+    </section>
+
+    <section id="motos">
+      <h2 style="color:#0b3d91; margin-bottom:12px;">Motos destacadas</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="https://mcn-images.bauersecure.com/wp-images/4705/600x400/bmws1000rr_2023_025.jpg" alt="BMW S1000RR">
+          <h3>BMW S1000RR</h3>
+          <div class="specs">
+            <p>Si buscas una máquina de competición homologada para carretera, ¡la S1000RR es una opción de primer nivel!.</p>
+            <ul>
+              <li>Motor: 999 cc</li>
+              <li>Potencia: 154 KW (210 CV)</li>
+              <li>Peso: 197 kg</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://www.ymhrent.com/wp-content/uploads/2021/03/mt09-2.jpg" alt="Yamaha MT-09">
+          <h3>Yamaha MT-09</h3>
+          <div class="specs">
+            <p> ¡Una moto con mucho carácter y potencia para disfrutar al máximo!.</p>
+            <ul>
+              <li>Motor: 890 cc</li>
+              <li>Potencia: 119 hp</li>
+              <li>Tipo: 3 cilindros</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="carros" style="margin-top:6px;">
+      <h2 style="color:#0b3d91; margin-bottom:12px;">Carros de lujo</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="https://motor.elpais.com/wp-content/uploads/2024/05/Ferrari-12Cilindri-1046x616.jpg" alt="Ferrari deportivo">
+          <h3>Ferrari</h3>
+          <div class="specs">
+            <p>¡Ícono del diseño y la potencia italiana!.</p>
+            <ul>
+              <li>Motor: V8 / V12</li>
+              <li>Potencia: +600 hp</li>
+              <li>Velocidad máx: 330 km/h</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://espirituracer.com/archivos/2021/03/lamborghini-murcielago-gt1-driftworks-tuning-3.jpg" alt="Lamborghini">
+          <h3>Lamborghini</h3>
+          <div class="specs">
+            <p> superdeportivo italiano de diseño radical y potencia extrema!.</p>
+            <ul>
+              <li>Motor: V10 / V12</li>
+              <li>Potencia: hasta 770 hp</li>
+              <li>Velocidad Maxima :  300 Km/h</li>
+              
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="card">
+        <h3>Contacto: 3045627890</h3>
+        <p>Proyecto universitario de Jeronimo Díaz</p>
+        <p>Email: Luxury Sports@gmail.com</p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Moto & Auto Luxury — Proyecto universitario</p>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
